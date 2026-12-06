@@ -23,7 +23,7 @@
 
 <body id="top">
 
-  <!-- ==================== 1. STICKY HEADER (HAR WAQT UPAR DIKHEGA) ==================== -->
+  <!-- ==================== 1. STICKY HEADER ==================== -->
   <header class="navbar navbar-expand-lg sticky-top sahulat-header">
     <div class="container">
       <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
@@ -44,8 +44,9 @@
       <div class="collapse navbar-collapse justify-content-end" id="sahulatMenu">
         <ul class="navbar-nav align-items-lg-center gap-lg-3 my-2 my-lg-0">
           <li class="nav-item"><a class="nav-link active" href="#landing">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
           <li class="nav-item"><a class="nav-link" href="#providers">Providers</a></li>
-          <li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+          <li class="nav-item"><a class="nav-link" href="#bilal-profile">Profile</a></li>
           <li class="nav-item"><a class="nav-link" href="#booking">Book Now</a></li>
           <li class="nav-item"><a class="nav-link" href="#my-bookings">My Bookings</a></li>
         </ul>
@@ -60,12 +61,22 @@
 
   <main>
 
-    <!-- ==================== 2. LANDING (HERO + STATS + 4 CATEGORIES) ==================== -->
+    <!-- ==================== 2. LANDING (HERO WITH SMOOTH SLIDER + STATS) ==================== -->
     <section id="landing" class="py-5">
       <div class="container">
-        <!-- High-Contrast Green/Ink Hero Banner with Custom BG Image -->
+        <!-- Hero Banner with Smooth Fading Background Slides -->
         <div class="hero-banner p-4 p-md-5 mb-4">
-          <div class="row align-items-center g-4">
+          
+          <!-- Smooth Background Image Slides -->
+          <div class="hero-slide slide-1" aria-hidden="true"></div>
+          <div class="hero-slide slide-2" aria-hidden="true"></div>
+          <div class="hero-slide slide-3" aria-hidden="true"></div>
+
+          <!-- High-Contrast Brand Gradient Overlay -->
+          <div class="hero-overlay" aria-hidden="true"></div>
+
+          <!-- Hero Content -->
+          <div class="row align-items-center g-4 hero-content-layer">
             <div class="col-lg-8">
               <span class="hero-pill mb-3">
                 <i class="fa-solid fa-shield-check me-1"></i> Pakistan's Everyday Super App
@@ -74,7 +85,7 @@
                 Trusted Home Services, Right at Your Doorstep
               </h1>
               <p class="hero-desc mb-4">
-                Book CNIC-verified electricians, plumbers, AC technicians, doctors, bill payments, and tutors across Karachi with transparent PKR pricing.
+                Book CNIC-verified electricians, plumbers, home cleaners, doctors, bill payments, and tutors across Karachi with transparent PKR pricing.
               </p>
 
               <!-- Search Box -->
@@ -85,7 +96,7 @@
                       <span class="input-group-text bg-transparent border-0 text-sahulat-blue">
                         <i class="fa-solid fa-magnifying-glass"></i>
                       </span>
-                      <input type="text" class="form-control border-0 shadow-none" placeholder="Search Electrician, Plumber, AC..." aria-label="Search service" />
+                      <input type="text" class="form-control border-0 shadow-none" placeholder="Search Electrician, Plumber, Doctor..." aria-label="Search service" />
                     </div>
                   </div>
                   <div class="col-md-4">
@@ -100,6 +111,7 @@
                         <option>PECHS</option>
                         <option>Gulistan-e-Johar</option>
                         <option>North Nazimabad</option>
+                        <option>Saddar</option>
                       </select>
                     </div>
                   </div>
@@ -138,7 +150,7 @@
         </div>
 
         <!-- Creative Mini Stats Bar -->
-        <div class="row g-3 mb-4 text-center">
+        <div class="row g-3 text-center">
           <div class="col-6 col-md-3">
             <div class="stat-pill-box p-3">
               <strong class="d-block fs-5 text-sahulat-green">500+</strong>
@@ -164,300 +176,286 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- 4 Service Category Cards (Wireframe Pattern) -->
+    <!-- ==================== 3. SERVICES SECTION (MERGED FRIEND'S STYLE + YOUR FEATURES) ==================== -->
+    <section id="services" class="py-5 border-top sahulat-border">
+      <div class="container">
+        <div class="section-heading text-center mb-5">
+          <span class="section-tag">OUR SERVICES</span>
+          <h2 class="h3 fw-bold text-ink mt-2 mb-2">What Do You Need Today?</h2>
+          <p class="text-muted mx-auto mb-0" style="max-width: 540px;">
+            Explore our services and find the right help for your everyday needs across Karachi.
+          </p>
+        </div>
+
         <div class="row g-3 g-md-4">
+          <!-- Home Services -->
           <div class="col-12 col-sm-6 col-lg-3">
-            <a href="#providers" class="category-card active-cat p-4 h-100 text-decoration-none">
-              <div class="cat-icon-box icon-green mb-3"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <a href="#providers" class="service-card-merged p-4 h-100 text-decoration-none">
+              <div class="service-icon-box home-icon mb-3">
+                <i class="fa-solid fa-house"></i>
+              </div>
               <h3 class="h5 fw-bold text-ink mb-2">Home Services</h3>
-              <p class="small text-muted mb-3">Electricians, plumbers, AC technicians &amp; home cleaning.</p>
-              <span class="small fw-semibold text-sahulat-green mt-auto">Browse Providers <i class="fa-solid fa-arrow-right ms-1"></i></span>
+              <p class="small text-muted mb-3">
+                Find electricians, plumbers, cleaners and other home service professionals.
+              </p>
+              <span class="small fw-bold text-sahulat-green mt-auto">
+                Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+              </span>
             </a>
           </div>
 
+                    <!-- Health -->
           <div class="col-12 col-sm-6 col-lg-3">
-            <a href="#providers" class="category-card p-4 h-100 text-decoration-none">
-              <div class="cat-icon-box icon-blue mb-3"><i class="fa-solid fa-heart-pulse"></i></div>
+            <a href="#providers" class="service-card-merged p-4 h-100 text-decoration-none">
+              <div class="service-icon-box health-icon mb-3">
+                <i class="fa-solid fa-heart-pulse"></i>
+              </div>
               <h3 class="h5 fw-bold text-ink mb-2">Health</h3>
-              <p class="small text-muted mb-3">Doctor visits, home nursing &amp; diagnostic lab tests.</p>
-              <span class="small fw-semibold text-sahulat-blue mt-auto">Explore Health <i class="fa-solid fa-arrow-right ms-1"></i></span>
+              <p class="small text-muted mb-3">
+                Discover healthcare services, medical professionals and home clinics.
+              </p>
+              <span class="small fw-bold text-sahulat-green mt-auto">
+                Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+              </span>
             </a>
           </div>
 
+          <!-- Bills & Top-ups -->
           <div class="col-12 col-sm-6 col-lg-3">
-            <a href="#providers" class="category-card p-4 h-100 text-decoration-none">
-              <div class="cat-icon-box icon-green mb-3"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <a href="#providers" class="service-card-merged p-4 h-100 text-decoration-none">
+              <div class="service-icon-box bills-icon mb-3">
+                <i class="fa-solid fa-wallet"></i>
+              </div>
               <h3 class="h5 fw-bold text-ink mb-2">Bills &amp; Top-ups</h3>
-              <p class="small text-muted mb-3">K-Electric, SSGC, internet bills &amp; instant mobile load.</p>
-              <span class="small fw-semibold text-sahulat-green mt-auto">Pay Bills <i class="fa-solid fa-arrow-right ms-1"></i></span>
+              <p class="small text-muted mb-3">
+                Find convenient solutions for utility bill payments and mobile top-ups.
+              </p>
+              <span class="small fw-bold text-sahulat-green mt-auto">
+                Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+              </span>
             </a>
           </div>
 
+          <!-- Education -->
           <div class="col-12 col-sm-6 col-lg-3">
-            <a href="#providers" class="category-card p-4 h-100 text-decoration-none">
-              <div class="cat-icon-box icon-blue mb-3"><i class="fa-solid fa-graduation-cap"></i></div>
+            <a href="#providers" class="service-card-merged p-4 h-100 text-decoration-none">
+              <div class="service-icon-box education-icon mb-3">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
               <h3 class="h5 fw-bold text-ink mb-2">Education</h3>
-              <p class="small text-muted mb-3">Verified home tutors &amp; IT skill courses for students.</p>
-              <span class="small fw-semibold text-sahulat-blue mt-auto">Find Tutors <i class="fa-solid fa-arrow-right ms-1"></i></span>
+              <p class="small text-muted mb-3">
+                Explore educational services, verified home tutors and learning opportunities.
+              </p>
+              <span class="small fw-bold text-sahulat-green mt-auto">
+                Explore Services <i class="fa-solid fa-arrow-right ms-1"></i>
+              </span>
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 3. PROVIDER LISTING SECTION ==================== -->
-    <section id="providers" class="py-5 border-top sahulat-border">
-      <div class="container">
-        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-3">
+          <!-- ==================== 4. PROVIDER LISTING SECTION ==================== -->
+
+    <section id="providers" class="py-5">
+      <div class="container providers-boxed">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
           <div>
-            <h2 class="h3 fw-bold text-ink mb-1">Home Services Providers</h2>
+            <span class="section-tag">OUR PROFESSIONALS</span>
+            <h2 class="h3 fw-bold text-ink mt-1 mb-1">Find Trusted Service Providers</h2>
             <p class="text-muted mb-0">Filter verified specialists by category and area</p>
           </div>
           <div class="d-flex flex-column flex-sm-row gap-2">
             <select class="form-select sahulat-select" aria-label="Filter by Category">
               <option value="all">All Categories</option>
-              <option value="electrician">Electrician</option>
-              <option value="ac">AC Technician</option>
-              <option value="plumber">Plumber</option>
-              <option value="carpenter">Carpenter</option>
-              <option value="cleaning">Home Cleaning</option>
+              <option value="Home Services">Home Services</option>
+              <option value="Health">Health</option>
+              <option value="Education">Education</option>
+              <option value="Bills & Top-ups">Bills &amp; Top-ups</option>
             </select>
             <select class="form-select sahulat-select" aria-label="Filter by Area">
               <option value="all">All Areas</option>
-              <option value="gulshan">Gulshan-e-Iqbal</option>
-              <option value="dha">DHA &amp; Clifton</option>
-              <option value="pechs">PECHS</option>
-              <option value="johar">Gulistan-e-Johar</option>
-              <option value="nazimabad">North Nazimabad</option>
+              <option value="Gulshan-e-Iqbal">Gulshan-e-Iqbal</option>
+              <option value="DHA & Clifton">DHA &amp; Clifton</option>
+              <option value="North Nazimabad">North Nazimabad</option>
+              <option value="Gulistan-e-Johar">Gulistan-e-Johar</option>
+              <option value="PECHS">PECHS</option>
+              <option value="Saddar">Saddar</option>
             </select>
           </div>
         </div>
 
-        <!-- Creative Quick Category Pills -->
+        <!-- Quick Category Pills -->
         <div class="d-flex flex-wrap gap-2 mb-4">
           <span class="filter-pill pill-active">All Specialists (6)</span>
           <span class="filter-pill">Electrician</span>
-          <span class="filter-pill">AC Technician</span>
           <span class="filter-pill">Plumber</span>
-          <span class="filter-pill">Carpenter</span>
-          <span class="filter-pill">Home Cleaning</span>
+          <span class="filter-pill">Home Cleaner</span>
+          <span class="filter-pill">Healthcare</span>
+          <span class="filter-pill">Home Tutor</span>
+          <span class="filter-pill">Bills &amp; Top-ups</span>
         </div>
 
         <!-- 6 Provider Cards in 2-Column Grid -->
-        <div class="row g-3 g-md-4">
-          <!-- Card 1 -->
+        <div class="row g-4">
+          <!-- Card 1: Bilal Ahmed -->
           <div class="col-12 col-md-6">
             <article class="provider-card p-4 h-100">
-              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
-                <div class="d-flex align-items-center gap-3">
-                  <img src="./assets/images/bilal-ahmed.png" alt="Bilal Ahmed" class="provider-photo" />
-                  <div>
-                    <div class="d-flex align-items-center flex-wrap gap-2">
-                      <h3 class="h6 fw-bold text-ink mb-0">Bilal Ahmed</h3>
-                      <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
-                    </div>
-                    <span class="service-pill pill-green mt-1">Electrician</span>
-                  </div>
-                </div>
-                <span class="fw-semibold small text-ink"><i class="fa-solid fa-star text-warning me-1"></i>4.9 (120)</span>
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <img src="./assets/images/bilal-ahmed.jpg" alt="Bilal Ahmed" class="provider-photo" />
+                <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
               </div>
-              <p class="small text-muted mb-3">
-                <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> Gulshan-e-Iqbal, PECHS &bull; UPS wiring &amp; breaker repair
-              </p>
-              <div class="d-flex gap-2">
-                <a href="#profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
-                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now</a>
+              <h3 class="h5 fw-bold text-ink mb-1">Bilal Ahmed</h3>
+              <span class="d-inline-block small fw-semibold text-sahulat-blue mb-2">Electrician</span>
+              <div class="small mb-3">
+                <i class="fa-solid fa-star text-warning me-1"></i><strong class="text-ink">4.9</strong> <span class="text-muted">(120 Reviews)</span>
+              </div>
+              <div class="provider-meta pt-3 mb-3">
+                <p class="small text-muted mb-2"><i class="fa-solid fa-location-dot text-sahulat-green me-2"></i>Gulshan-e-Iqbal, PECHS, Karachi</p>
+                <p class="small text-muted mb-0"><i class="fa-solid fa-briefcase text-sahulat-green me-2"></i>7 Years Experience &bull; UPS &amp; Breaker Repair</p>
+              </div>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#bilal-profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
+                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now <i class="fa-solid fa-arrow-right ms-1"></i></a>
               </div>
             </article>
           </div>
 
-          <!-- Card 2 -->
+          <!-- Card 2: Farhan Ali -->
           <div class="col-12 col-md-6">
             <article class="provider-card p-4 h-100">
-              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
-                <div class="d-flex align-items-center gap-3">
-                  <img src="./assets/images/usman-tariq.png" alt="Usman Tariq" class="provider-photo" />
-                  <div>
-                    <div class="d-flex align-items-center flex-wrap gap-2">
-                      <h3 class="h6 fw-bold text-ink mb-0">Usman Tariq</h3>
-                      <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
-                    </div>
-                    <span class="service-pill pill-blue mt-1">AC Technician</span>
-                  </div>
-                </div>
-                <span class="fw-semibold small text-ink"><i class="fa-solid fa-star text-warning me-1"></i>4.8 (95)</span>
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <img src="./assets/images/farhan-ali.jpg" alt="Farhan Ali" class="provider-photo" />
+                <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
               </div>
-              <p class="small text-muted mb-3">
-                <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> DHA &amp; Clifton &bull; Inverter AC master service &amp; gas refill
-              </p>
-              <div class="d-flex gap-2">
-                <a href="#profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
-                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now</a>
+              <h3 class="h5 fw-bold text-ink mb-1">Farhan Ali</h3>
+              <span class="d-inline-block small fw-semibold text-sahulat-blue mb-2">Plumber</span>
+              <div class="small mb-3">
+                <i class="fa-solid fa-star text-warning me-1"></i><strong class="text-ink">4.8</strong> <span class="text-muted">(95 Reviews)</span>
+              </div>
+              <div class="provider-meta pt-3 mb-3">
+                <p class="small text-muted mb-2"><i class="fa-solid fa-location-dot text-sahulat-green me-2"></i>DHA &amp; Clifton, Karachi</p>
+                <p class="small text-muted mb-0"><i class="fa-solid fa-briefcase text-sahulat-green me-2"></i>6 Years Experience &bull; Water Motor &amp; Pipe Repair</p>
+              </div>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#farhan-profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
+                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now <i class="fa-solid fa-arrow-right ms-1"></i></a>
               </div>
             </article>
           </div>
 
-          <!-- Card 3 -->
+          <!-- Card 3: Syeda Razia -->
           <div class="col-12 col-md-6">
             <article class="provider-card p-4 h-100">
-              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
-                <div class="d-flex align-items-center gap-3">
-                  <img src="./assets/images/kamran-siddiqui.png" alt="Kamran Siddiqui" class="provider-photo" />
-                  <div>
-                    <div class="d-flex align-items-center flex-wrap gap-2">
-                      <h3 class="h6 fw-bold text-ink mb-0">Kamran Siddiqui</h3>
-                      <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
-                    </div>
-                    <span class="service-pill pill-green mt-1">Plumber</span>
-                  </div>
-                </div>
-                <span class="fw-semibold small text-ink"><i class="fa-solid fa-star text-warning me-1"></i>4.7 (84)</span>
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <img src="./assets/images/syeda-razia.jpg" alt="Syeda Razia" class="provider-photo" />
+                <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
               </div>
-              <p class="small text-muted mb-3">
-                <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> PECHS &amp; Bahadurabad &bull; Water motor &amp; pipe leak repair
-              </p>
-              <div class="d-flex gap-2">
-                <a href="#profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
-                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now</a>
+              <h3 class="h5 fw-bold text-ink mb-1">Syeda Razia</h3>
+              <span class="d-inline-block small fw-semibold text-sahulat-blue mb-2">Home Cleaner</span>
+              <div class="small mb-3">
+                <i class="fa-solid fa-star text-warning me-1"></i><strong class="text-ink">4.8</strong> <span class="text-muted">(88 Reviews)</span>
+              </div>
+              <div class="provider-meta pt-3 mb-3">
+                <p class="small text-muted mb-2"><i class="fa-solid fa-location-dot text-sahulat-green me-2"></i>North Nazimabad, Karachi</p>
+                <p class="small text-muted mb-0"><i class="fa-solid fa-briefcase text-sahulat-green me-2"></i>5 Years Experience &bull; Deep Home Sanitization</p>
+              </div>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#razia-profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
+                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now <i class="fa-solid fa-arrow-right ms-1"></i></a>
               </div>
             </article>
           </div>
 
-          <!-- Card 4 -->
+          <!-- Card 4: Dr. Raja Shehzad -->
           <div class="col-12 col-md-6">
             <article class="provider-card p-4 h-100">
-              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
-                <div class="d-flex align-items-center gap-3">
-                  <img src="./assets/images/sanaullah-khan.png" alt="Sanaullah Khan" class="provider-photo" />
-                  <div>
-                    <div class="d-flex align-items-center flex-wrap gap-2">
-                      <h3 class="h6 fw-bold text-ink mb-0">Sanaullah Khan</h3>
-                      <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
-                    </div>
-                    <span class="service-pill pill-blue mt-1">Carpenter</span>
-                  </div>
-                </div>
-                <span class="fw-semibold small text-ink"><i class="fa-solid fa-star text-warning me-1"></i>4.9 (110)</span>
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <img src="./assets/images/dr-raja-shehzad.jpg" alt="Dr. Raja Shehzad" class="provider-photo" />
+                <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
               </div>
-              <p class="small text-muted mb-3">
-                <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> Gulistan-e-Johar &bull; Door locks, wardrobes &amp; wood repairs
-              </p>
-              <div class="d-flex gap-2">
-                <a href="#profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
-                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now</a>
+              <h3 class="h5 fw-bold text-ink mb-1">Dr. Raja Shehzad</h3>
+              <span class="d-inline-block small fw-semibold text-sahulat-blue mb-2">Healthcare</span>
+              <div class="small mb-3">
+                <i class="fa-solid fa-star text-warning me-1"></i><strong class="text-ink">4.9</strong> <span class="text-muted">(150 Reviews)</span>
+              </div>
+              <div class="provider-meta pt-3 mb-3">
+                <p class="small text-muted mb-2"><i class="fa-solid fa-location-dot text-sahulat-green me-2"></i>Clifton &amp; PECHS, Karachi</p>
+                <p class="small text-muted mb-0"><i class="fa-solid fa-briefcase text-sahulat-green me-2"></i>9 Years Experience &bull; General Physician</p>
+              </div>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#raja-profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
+                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now <i class="fa-solid fa-arrow-right ms-1"></i></a>
               </div>
             </article>
           </div>
 
-          <!-- Card 5 -->
+          <!-- Card 5: Aifa Waseem -->
           <div class="col-12 col-md-6">
             <article class="provider-card p-4 h-100">
-              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
-                <div class="d-flex align-items-center gap-3">
-                  <img src="./assets/images/zeeshan-raza.png" alt="Zeeshan Raza" class="provider-photo" />
-                  <div>
-                    <div class="d-flex align-items-center flex-wrap gap-2">
-                      <h3 class="h6 fw-bold text-ink mb-0">Zeeshan Raza</h3>
-                      <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
-                    </div>
-                    <span class="service-pill pill-green mt-1">Home Cleaning</span>
-                  </div>
-                </div>
-                <span class="fw-semibold small text-ink"><i class="fa-solid fa-star text-warning me-1"></i>4.8 (76)</span>
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <img src="./assets/images/aifa-waseem.jpg" alt="Aifa Waseem" class="provider-photo" />
+                <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
               </div>
-              <p class="small text-muted mb-3">
-                <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> North Nazimabad &bull; Water tank sanitization &amp; sofa wash
-              </p>
-              <div class="d-flex gap-2">
-                <a href="#profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
-                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now</a>
+              <h3 class="h5 fw-bold text-ink mb-1">Aifa Waseem</h3>
+              <span class="d-inline-block small fw-semibold text-sahulat-blue mb-2">Home Tutor</span>
+              <div class="small mb-3">
+                <i class="fa-solid fa-star text-warning me-1"></i><strong class="text-ink">4.9</strong> <span class="text-muted">(110 Reviews)</span>
+              </div>
+              <div class="provider-meta pt-3 mb-3">
+                <p class="small text-muted mb-2"><i class="fa-solid fa-location-dot text-sahulat-green me-2"></i>Gulistan-e-Johar, Karachi</p>
+                <p class="small text-muted mb-0"><i class="fa-solid fa-briefcase text-sahulat-green me-2"></i>5 Years Experience &bull; O/A Levels &amp; Science</p>
+              </div>
+              <div class="d-flex gap-2 mt-auto">
+                              <a href="#aifa-profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
+                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now <i class="fa-solid fa-arrow-right ms-1"></i></a>
               </div>
             </article>
           </div>
 
-          <!-- Card 6 -->
+          <!-- Card 6: Ali Raza -->
           <div class="col-12 col-md-6">
             <article class="provider-card p-4 h-100">
-              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
-                <div class="d-flex align-items-center gap-3">
-                  <img src="./assets/images/farhan-hashmi.png" alt="Farhan Hashmi" class="provider-photo" />
-                  <div>
-                    <div class="d-flex align-items-center flex-wrap gap-2">
-                      <h3 class="h6 fw-bold text-ink mb-0">Farhan Hashmi</h3>
-                      <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
-                    </div>
-                    <span class="service-pill pill-blue mt-1">Appliance Repair</span>
-                  </div>
-                </div>
-                <span class="fw-semibold small text-ink"><i class="fa-solid fa-star text-warning me-1"></i>4.9 (132)</span>
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <img src="./assets/images/ali-raza.jpg" alt="Ali Raza" class="provider-photo" />
+                <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
               </div>
-              <p class="small text-muted mb-3">
-                <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> Bahadurabad &bull; Washing machine &amp; refrigerator repair
-              </p>
-              <div class="d-flex gap-2">
-                <a href="#profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
-                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now</a>
+              <h3 class="h5 fw-bold text-ink mb-1">Ali Raza</h3>
+              <span class="d-inline-block small fw-semibold text-sahulat-blue mb-2">Bills &amp; Top-ups</span>
+              <div class="small mb-3">
+                <i class="fa-solid fa-star text-warning me-1"></i><strong class="text-ink">4.7</strong> <span class="text-muted">(75 Reviews)</span>
+              </div>
+              <div class="provider-meta pt-3 mb-3">
+                <p class="small text-muted mb-2"><i class="fa-solid fa-location-dot text-sahulat-green me-2"></i>Saddar &amp; Bahadurabad, Karachi</p>
+                <p class="small text-muted mb-0"><i class="fa-solid fa-briefcase text-sahulat-green me-2"></i>5 Years Experience &bull; Utility Bills &amp; Top-ups</p>
+              </div>
+              <div class="d-flex gap-2 mt-auto">
+                <a href="#ali-profile" class="btn btn-sahulat-outline btn-sm flex-fill py-2">View Profile</a>
+                <a href="#booking" class="btn btn-sahulat-green btn-sm flex-fill py-2">Book Now <i class="fa-solid fa-arrow-right ms-1"></i></a>
               </div>
             </article>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- ==================== 4. PROVIDER PROFILE SECTION ==================== -->
-    <section id="profile" class="py-5 border-top sahulat-border">
-      <div class="container">
-        <div class="mb-4">
-          <h2 class="h3 fw-bold text-ink mb-1">Provider Profile</h2>
-          <p class="text-muted mb-0">Verified experience, PKR price range, and service areas</p>
-        </div>
 
-        <div class="profile-card p-4 p-md-5">
-          <div class="d-flex flex-column flex-sm-row align-items-sm-center gap-4 pb-4 border-bottom sahulat-border">
-            <img src="./assets/images/bilal-ahmed.png" alt="Bilal Ahmed" class="profile-lg-photo" />
-            <div>
-              <div class="d-flex align-items-center flex-wrap gap-2 mb-1">
-                <h3 class="h4 fw-bold text-ink mb-0">Bilal Ahmed</h3>
-                <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> CNIC &amp; Skill Verified</span>
-              </div>
-              <p class="text-muted mb-2">Senior Residential &amp; Commercial Electrician</p>
-              <div class="d-flex flex-wrap gap-3 small">
-                <span><i class="fa-solid fa-briefcase text-sahulat-blue me-1"></i><strong>7 Years</strong> Experience</span>
-                <span><i class="fa-solid fa-tag text-sahulat-green me-1"></i><strong>PKR 800 – 2,500</strong></span>
-                <span><i class="fa-solid fa-star text-warning me-1"></i><strong>4.9</strong> (120 Reviews)</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pt-4">
-            <p class="mb-3">
-              Specializes in UPS &amp; solar inverter wiring, circuit breaker panel replacement, concealed home wiring, and short-circuit troubleshooting with a 7-day workmanship guarantee.
-            </p>
-            <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
-              <span class="fw-semibold small text-ink me-1">Areas Served:</span>
-              <span class="area-badge">Gulshan-e-Iqbal</span>
-              <span class="area-badge">Gulistan-e-Johar</span>
-              <span class="area-badge">PECHS</span>
-              <span class="area-badge">Bahadurabad</span>
-            </div>
-            <a href="#booking" class="btn btn-sahulat-blue px-4 py-2">Book Now</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 5. BOOKING FORM SECTION ==================== -->
-    <section id="booking" class="py-5 border-top sahulat-border">
+          <!-- ==================== 6. BOOKING FORM SECTION ==================== -->
+    <section id="booking" class="py-5 border-top sahulat-border bg-mint-section">
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-lg-8">
             <div class="mb-4">
-              <h2 class="h3 fw-bold text-ink mb-1">Book a Service</h2>
+              <span class="section-tag">BOOK A SERVICE</span>
+              <h2 class="h3 fw-bold text-ink mt-1 mb-1">Book a Service</h2>
               <p class="text-muted mb-0">Fill out every field below to confirm your service request</p>
             </div>
 
-            <form action="#my-bookings" class="booking-form-card p-4 p-md-5">
+            <form action="#my-bookings" class="booking-form-card p-4 p-md-5 bg-white">
               <div class="d-flex flex-column gap-3">
                 <div>
                   <label for="custName" class="form-label fw-semibold text-ink small">Full Name *</label>
@@ -479,6 +477,7 @@
                       <option>PECHS</option>
                       <option>Gulistan-e-Johar</option>
                       <option>North Nazimabad</option>
+                      <option>Saddar</option>
                     </select>
                   </div>
 
@@ -500,7 +499,7 @@
 
                 <div>
                   <label for="bookNotes" class="form-label fw-semibold text-ink small">Notes / Issue Description *</label>
-                  <textarea id="bookNotes" rows="3" class="form-control sahulat-input" placeholder="Describe the problem clearly (e.g. UPS battery wiring check or AC gas refill)..." required minlength="10"></textarea>
+                  <textarea id="bookNotes" rows="3" class="form-control sahulat-input" placeholder="Describe the problem clearly (e.g. UPS battery wiring check or plumbing leak)..." required minlength="10"></textarea>
                 </div>
               </div>
 
@@ -519,53 +518,135 @@
       </div>
     </section>
 
-    <!-- ==================== 6. MY BOOKINGS SECTION ==================== -->
+    <!-- ==================== 7. BOOKING MANAGEMENT & MY BOOKINGS SECTION ==================== -->
     <section id="my-bookings" class="py-5 border-top sahulat-border">
       <div class="container">
-        <div class="mb-4">
-          <h2 class="h3 fw-bold text-ink mb-1">My Bookings</h2>
-          <p class="text-muted mb-0">Your recent service requests and live booking statuses</p>
+                <div class="text-center mb-4">
+          <span class="section-tag">BOOKING MANAGEMENT</span>
+          <h2 class="h3 fw-bold text-ink mt-1 mb-1">My Bookings</h2>
+          <p class="text-muted mb-0">Manage and track all your service bookings in one place.</p>
         </div>
 
-        <div class="bookings-wrapper p-3 p-md-4 d-flex flex-column gap-3">
-          <div class="booking-item-row p-3 p-md-4 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
-            <div>
-              <h3 class="h6 fw-bold text-ink mb-1">Electrician — Bilal Ahmed</h3>
-              <p class="small text-muted mb-0">
-                <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> Gulshan-e-Iqbal &bull; 06 Dec 2026 (Morning 9 AM – 12 PM)
-              </p>
+        <!-- 4 Status Cards (Merged from Friend's Dashboard) -->
+        <div class="row g-3 mb-4">
+          <!-- Pending -->
+          <div class="col-6 col-lg-3">
+            <div class="stat-dashboard-card pending-stat p-3 h-100">
+              <div class="stat-dash-icon">
+                <i class="fa-regular fa-clock"></i>
+              </div>
+              <div>
+                <p class="fw-bold text-ink mb-0 small">Pending</p>
+                <span class="text-muted" style="font-size: 12px;">Awaiting confirmation</span>
+              </div>
             </div>
-            <span class="status-pill pill-confirmed">Confirmed</span>
           </div>
 
-          <div class="booking-item-row p-3 p-md-4 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
-            <div>
-              <h3 class="h6 fw-bold text-ink mb-1">AC Technician — Usman Tariq</h3>
-              <p class="small text-muted mb-0">
-                <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> DHA &amp; Clifton &bull; 07 Dec 2026 (Afternoon 12 PM – 4 PM)
-              </p>
+          <!-- Confirmed -->
+          <div class="col-6 col-lg-3">
+            <div class="stat-dashboard-card confirmed-stat p-3 h-100">
+              <div class="stat-dash-icon">
+                <i class="fa-solid fa-circle-check"></i>
+              </div>
+              <div>
+                <p class="fw-bold text-ink mb-0 small">Confirmed</p>
+                <span class="text-muted" style="font-size: 12px;">Booking approved</span>
+              </div>
             </div>
-            <span class="status-pill pill-pending">Pending</span>
           </div>
 
-          <div class="booking-item-row p-3 p-md-4 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
-            <div>
-              <h3 class="h6 fw-bold text-ink mb-1">Plumber — Kamran Siddiqui</h3>
-              <p class="small text-muted mb-0">
-                <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> PECHS &bull; 02 Dec 2026 (Evening 4 PM – 8 PM)
-              </p>
+          <!-- Completed -->
+          <div class="col-6 col-lg-3">
+            <div class="stat-dashboard-card completed-stat p-3 h-100">
+              <div class="stat-dash-icon">
+                <i class="fa-solid fa-check-double"></i>
+              </div>
+              <div>
+                <p class="fw-bold text-ink mb-0 small">Completed</p>
+                <span class="text-muted" style="font-size: 12px;">Service successfully finished</span>
+              </div>
             </div>
-            <span class="status-pill pill-completed">Completed</span>
           </div>
 
-          <div class="booking-item-row p-3 p-md-4 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
-            <div>
-              <h3 class="h6 fw-bold text-ink mb-1">Carpenter — Sanaullah Khan</h3>
-              <p class="small text-muted mb-0">
-                <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> Gulistan-e-Johar &bull; 29 Nov 2026 (Morning 9 AM – 12 PM)
-              </p>
+          <!-- Cancelled -->
+          <div class="col-6 col-lg-3">
+            <div class="stat-dashboard-card cancelled-stat p-3 h-100">
+              <div class="stat-dash-icon">
+                <i class="fa-solid fa-ban"></i>
+              </div>
+              <div>
+                <h3 class="h5 fw-bold text-ink mb-0">0</h3>
+                <p class="fw-bold text-ink mb-0 small">Cancelled</p>
+              </div>
             </div>
-            <span class="status-pill pill-cancelled">Cancelled</span>
+          </div>
+        </div>
+
+        <!-- Recent Bookings List & Empty State -->
+        <div class="bookings-wrapper p-3 p-md-4 bg-white">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 border-bottom sahulat-border">
+            <div>
+              <h3 class="h6 fw-bold text-ink mb-0">Recent Bookings</h3>
+              <p class="small text-muted mb-0">Your latest service requests</p>
+            </div>
+            <span class="total-bookings-badge">0 Bookings</span>
+          </div>
+
+          <!-- Empty State Box -->
+          <div class="empty-bookings-box text-center p-4 mb-4">
+            <div class="empty-cal-icon mx-auto mb-3">
+              <i class="fa-solid fa-calendar-check"></i>
+            </div>
+            <h4 class="h6 fw-bold text-ink mb-1">No Bookings Yet</h4>
+            <p class="small text-muted mx-auto mb-3" style="max-width: 400px;">
+              You haven't made any bookings yet. Your service requests will appear here.
+            </p>
+            <a href="#booking" class="btn btn-sahulat-green btn-sm px-4 py-2">
+              Book a Service <i class="fa-solid fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+
+          <!-- Sample Status Rows -->
+          <div class="d-flex flex-column gap-3">
+            <div class="booking-item-row p-3 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+              <div>
+                <h3 class="h6 fw-bold text-ink mb-1">Electrician — Bilal Ahmed</h3>
+                <p class="small text-muted mb-0">
+                  <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> Gulshan-e-Iqbal &bull; 06 Dec 2026 (Morning 9 AM – 12 PM)
+                </p>
+              </div>
+              <span class="status-pill pill-confirmed">Confirmed</span>
+            </div>
+
+            <div class="booking-item-row p-3 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+              <div>
+                <h3 class="h6 fw-bold text-ink mb-1">Plumber — Farhan Ali</h3>
+                <p class="small text-muted mb-0">
+                  <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> DHA &amp; Clifton &bull; 07 Dec 2026 (Afternoon 12 PM – 4 PM)
+                </p>
+              </div>
+              <span class="status-pill pill-pending">Pending</span>
+            </div>
+
+            <div class="booking-item-row p-3 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+              <div>
+                <h3 class="h6 fw-bold text-ink mb-1">Home Cleaner — Syeda Razia</h3>
+                <p class="small text-muted mb-0">
+                  <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> North Nazimabad &bull; 02 Dec 2026 (Evening 4 PM – 8 PM)
+                </p>
+              </div>
+              <span class="status-pill pill-completed">Completed</span>
+            </div>
+
+            <div class="booking-item-row p-3 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+              <div>
+                <h3 class="h6 fw-bold text-ink mb-1">Healthcare — Dr. Raja Shehzad</h3>
+                <p class="small text-muted mb-0">
+                  <i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i> Clifton &bull; 29 Nov 2026 (Morning 9 AM – 12 PM)
+                </p>
+              </div>
+              <span class="status-pill pill-cancelled">Cancelled</span>
+            </div>
           </div>
         </div>
       </div>
@@ -573,7 +654,7 @@
 
   </main>
 
-  <!-- ==================== 7. FOOTER ==================== -->
+  <!-- ==================== 8. FOOTER ==================== -->
   <footer class="sahulat-footer pt-5 pb-4">
     <div class="container">
       <div class="row g-4 pb-4 border-bottom border-secondary">
@@ -593,6 +674,7 @@
 
         <div class="col-md-6 d-flex flex-wrap align-items-center justify-content-md-end gap-3">
           <a href="#landing" class="footer-link">Home</a>
+          <a href="#services" class="footer-link">Services</a>
           <a href="#providers" class="footer-link">Providers</a>
           <a href="#profile" class="footer-link">Profile</a>
           <a href="#booking" class="footer-link">Book Now</a>
@@ -610,6 +692,199 @@
   <a href="#top" class="back-to-top-btn" aria-label="Back to Top" title="Back to Top">
     <i class="fa-solid fa-arrow-up"></i>
   </a>
+
+
+
+        <!-- ==================== 5 PROVIDER PROFILE POPUP MODALS ==================== -->
+
+    <!-- ==================== 6 PROVIDER PROFILE POPUP MODALS ==================== -->
+
+  <!-- 1. Bilal Ahmed Modal -->
+  <div class="sahulat-modal" id="bilal-profile">
+    <div class="sahulat-modal-box">
+      <a href="#providers" class="close-modal-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <div class="d-flex align-items-center gap-3 pb-3 border-bottom sahulat-border">
+        <img src="./assets/images/bilal-ahmed.jpg" alt="Bilal Ahmed" class="modal-photo" />
+        <div>
+          <h3 class="h5 fw-bold text-ink mb-0">Bilal Ahmed</h3>
+          <span class="small fw-semibold text-sahulat-blue d-block">Electrician</span>
+          <span class="verified-badge mt-1"><i class="fa-solid fa-circle-check"></i> CNIC &amp; Skill Verified</span>
+        </div>
+      </div>
+      <div class="py-3 d-flex flex-column gap-3">
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-briefcase"></i>
+          <div><span class="small text-muted d-block">Experience</span><strong class="small text-ink">7 Years (4.9 ★ &bull; 120 Reviews)</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-money-bill-wave"></i>
+          <div><span class="small text-muted d-block">Price Range</span><strong class="small text-ink">PKR 800 – 2,500</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><span class="small text-muted d-block">Areas Served</span><strong class="small text-ink">Gulshan-e-Iqbal, PECHS, Bahadurabad</strong></div>
+        </div>
+        <p class="small text-muted mb-0">UPS &amp; solar inverter wiring, breaker panel repair, and short-circuit troubleshooting with 7-day warranty.</p>
+      </div>
+      <a href="#booking" class="btn btn-sahulat-green w-100 py-2">Book Bilal Ahmed <i class="fa-solid fa-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+
+  <!-- 2. Farhan Ali Modal -->
+  <div class="sahulat-modal" id="farhan-profile">
+    <div class="sahulat-modal-box">
+      <a href="#providers" class="close-modal-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <div class="d-flex align-items-center gap-3 pb-3 border-bottom sahulat-border">
+        <img src="./assets/images/farhan-ali.jpg" alt="Farhan Ali" class="modal-photo" />
+        <div>
+          <h3 class="h5 fw-bold text-ink mb-0">Farhan Ali</h3>
+          <span class="small fw-semibold text-sahulat-blue d-block">Plumber</span>
+          <span class="verified-badge mt-1"><i class="fa-solid fa-circle-check"></i> CNIC &amp; Skill Verified</span>
+        </div>
+      </div>
+      <div class="py-3 d-flex flex-column gap-3">
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-briefcase"></i>
+          <div><span class="small text-muted d-block">Experience</span><strong class="small text-ink">6 Years (4.8 ★ &bull; 95 Reviews)</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-money-bill-wave"></i>
+          <div><span class="small text-muted d-block">Price Range</span><strong class="small text-ink">PKR 1,000 – 3,500</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><span class="small text-muted d-block">Areas Served</span><strong class="small text-ink">DHA &amp; Clifton, Karachi</strong></div>
+        </div>
+        <p class="small text-muted mb-0">Water motor installation, underground pipe leak repair, bathroom fittings, and geyser servicing.</p>
+      </div>
+      <a href="#booking" class="btn btn-sahulat-green w-100 py-2">Book Farhan Ali <i class="fa-solid fa-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+
+  <!-- 3. Syeda Razia Modal -->
+  <div class="sahulat-modal" id="razia-profile">
+    <div class="sahulat-modal-box">
+      <a href="#providers" class="close-modal-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <div class="d-flex align-items-center gap-3 pb-3 border-bottom sahulat-border">
+        <img src="./assets/images/syeda-razia.jpg" alt="Syeda Razia" class="modal-photo" />
+        <div>
+          <h3 class="h5 fw-bold text-ink mb-0">Syeda Razia</h3>
+          <span class="small fw-semibold text-sahulat-blue d-block">Home Cleaner</span>
+          <span class="verified-badge mt-1"><i class="fa-solid fa-circle-check"></i> CNIC &amp; Skill Verified</span>
+        </div>
+      </div>
+      <div class="py-3 d-flex flex-column gap-3">
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-briefcase"></i>
+          <div><span class="small text-muted d-block">Experience</span><strong class="small text-ink">5 Years (4.8 ★ &bull; 88 Reviews)</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-money-bill-wave"></i>
+          <div><span class="small text-muted d-block">Price Range</span><strong class="small text-ink">PKR 2,000 – 6,000</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><span class="small text-muted d-block">Areas Served</span><strong class="small text-ink">North Nazimabad, Gulshan-e-Iqbal</strong></div>
+        </div>
+        <p class="small text-muted mb-0">Full house deep cleaning, kitchen &amp; washroom sanitization, sofa shampooing, and move-in cleanup.</p>
+      </div>
+      <a href="#booking" class="btn btn-sahulat-green w-100 py-2">Book Syeda Razia <i class="fa-solid fa-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+
+  <!-- 4. Dr. Raja Shehzad Modal -->
+  <div class="sahulat-modal" id="raja-profile">
+    <div class="sahulat-modal-box">
+      <a href="#providers" class="close-modal-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <div class="d-flex align-items-center gap-3 pb-3 border-bottom sahulat-border">
+        <img src="./assets/images/dr-raja-shehzad.jpg" alt="Dr. Raja Shehzad" class="modal-photo" />
+        <div>
+          <h3 class="h5 fw-bold text-ink mb-0">Dr. Raja Shehzad</h3>
+          <span class="small fw-semibold text-sahulat-blue d-block">Healthcare (General Physician)</span>
+          <span class="verified-badge mt-1"><i class="fa-solid fa-circle-check"></i> PMDC &amp; CNIC Verified</span>
+        </div>
+      </div>
+      <div class="py-3 d-flex flex-column gap-3">
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-briefcase"></i>
+          <div><span class="small text-muted d-block">Experience</span><strong class="small text-ink">9 Years (4.9 ★ &bull; 150 Reviews)</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-money-bill-wave"></i>
+          <div><span class="small text-muted d-block">Consultation Fee</span><strong class="small text-ink">PKR 1,500 – 4,000</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><span class="small text-muted d-block">Areas Served</span><strong class="small text-ink">Clifton, DHA, PECHS</strong></div>
+        </div>
+        <p class="small text-muted mb-0">Doorstep medical checkups, elderly care, blood pressure/diabetes monitoring, and home diagnostic guidance.</p>
+      </div>
+      <a href="#booking" class="btn btn-sahulat-green w-100 py-2">Book Dr. Raja Shehzad <i class="fa-solid fa-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+
+  <!-- 5. Aifa Waseem Modal -->
+  <div class="sahulat-modal" id="aifa-profile">
+    <div class="sahulat-modal-box">
+      <a href="#providers" class="close-modal-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <div class="d-flex align-items-center gap-3 pb-3 border-bottom sahulat-border">
+        <img src="./assets/images/aifa-waseem.jpg" alt="Aifa Waseem" class="modal-photo" />
+        <div>
+          <h3 class="h5 fw-bold text-ink mb-0">Aifa Waseem</h3>
+          <span class="small fw-semibold text-sahulat-blue d-block">Home Tutor</span>
+          <span class="verified-badge mt-1"><i class="fa-solid fa-circle-check"></i> Degree &amp; CNIC Verified</span>
+        </div>
+      </div>
+      <div class="py-3 d-flex flex-column gap-3">
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-briefcase"></i>
+          <div><span class="small text-muted d-block">Experience</span><strong class="small text-ink">5 Years (4.9 ★ &bull; 110 Reviews)</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-money-bill-wave"></i>
+          <div><span class="small text-muted d-block">Monthly / Session Range</span><strong class="small text-ink">PKR 4,000 – 10,000</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><span class="small text-muted d-block">Areas Served</span><strong class="small text-ink">Gulistan-e-Johar, Gulshan-e-Iqbal</strong></div>
+        </div>
+        <p class="small text-muted mb-0">One-on-one home tutoring for Matric, O/A Levels, Mathematics, English, and General Science.</p>
+      </div>
+      <a href="#booking" class="btn btn-sahulat-green w-100 py-2">Book Aifa Waseem <i class="fa-solid fa-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+
+    <!-- 6. Ali Raza Modal -->
+  <div class="sahulat-modal" id="ali-profile">
+    <div class="sahulat-modal-box">
+      <a href="#providers" class="close-modal-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <div class="d-flex align-items-center gap-3 pb-3 border-bottom sahulat-border">
+        <img src="./assets/images/ali-raza.jpg" alt="Ali Raza" class="modal-photo" />
+        <div>
+          <h3 class="h5 fw-bold text-ink mb-0">Ali Raza</h3>
+          <span class="small fw-semibold text-sahulat-blue d-block">Bills &amp; Top-ups Specialist</span>
+          <span class="verified-badge mt-1"><i class="fa-solid fa-circle-check"></i> CNIC &amp; Merchant Verified</span>
+        </div>
+      </div>
+      <div class="py-3 d-flex flex-column gap-3">
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-briefcase"></i>
+          <div><span class="small text-muted d-block">Experience</span><strong class="small text-ink">5 Years (4.7 ★ &bull; 75 Reviews)</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-money-bill-wave"></i>
+          <div><span class="small text-muted d-block">Service Charges</span><strong class="small text-ink">PKR 200 – 1,500</strong></div>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><span class="small text-muted d-block">Areas Served</span><strong class="small text-ink">Saddar, Bahadurabad, PECHS</strong></div>
+        </div>
+        <p class="small text-muted mb-0">Instant K-Electric, SSGC, PTCL bill clearance, mobile easy-load packages, and digital receipt delivery.</p>
+      </div>
+      <a href="#booking" class="btn btn-sahulat-green w-100 py-2">Book Ali Raza <i class="fa-solid fa-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+
 
 </body>
 </html>

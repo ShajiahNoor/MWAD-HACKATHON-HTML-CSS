@@ -10,7 +10,7 @@ img {
   height: auto;
 }
 
-/* ==================== 1. DESKTOP VIEW (1280px and above) ==================== */
+/* ==================== 1. DESKTOP VIEW (1200px and above) ==================== */
 @media (min-width: 1200px) {
   .container {
     max-width: 1200px;
@@ -67,6 +67,10 @@ img {
   .hero-banner h1 {
     font-size: 30px;
   }
+
+  .stat-dashboard-card {
+    padding: 16px !important;
+  }
 }
 
 /* ==================== 3. MOBILE VIEW (375px - 575px) ==================== */
@@ -106,6 +110,7 @@ img {
     min-width: 100%;
   }
 
+  .service-card-merged,
   .provider-card,
   .profile-card,
   .booking-form-card,
@@ -113,9 +118,31 @@ img {
     padding: 18px !important;
   }
 
-  .profile-lg-photo {
-    width: 68px;
-    height: 68px;
+  .provider-initials {
+    width: 46px;
+    height: 46px;
+    font-size: 15px;
+  }
+
+  .profile-lg-initials {
+    width: 66px;
+    height: 66px;
+    font-size: 20px;
+  }
+
+  .stat-dashboard-card {
+    gap: 10px;
+    padding: 14px !important;
+  }
+
+  .stat-dash-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .empty-bookings-box {
+    padding: 24px 14px !important;
   }
 
   .back-to-top-btn {
