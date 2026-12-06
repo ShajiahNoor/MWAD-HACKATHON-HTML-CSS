@@ -1,0 +1,127 @@
+/* ==================== GLOBAL FLEXBOX & OVERFLOW PROTECTION ==================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ==================== 1. DESKTOP VIEW (1280px and above) ==================== */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1200px;
+  }
+
+  .hero-banner h1 {
+    font-size: 38px;
+    line-height: 1.25;
+  }
+
+  .search-divider {
+    border-left: 1px solid #D4E4DA;
+    padding-left: 8px;
+  }
+}
+
+/* ==================== 2. TABLET VIEW (768px - 991px) ==================== */
+@media (max-width: 991px) {
+  .sahulat-header {
+    padding: 8px 0;
+  }
+
+  .navbar-toggler {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  #sahulatMenu {
+    background-color: #FFFFFF;
+    border-top: 1px solid #D4E4DA;
+    margin-top: 10px;
+    padding-top: 12px;
+    padding-bottom: 8px;
+  }
+
+  .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .sahulat-header .nav-link {
+    padding: 6px 2px;
+    border-bottom: none;
+  }
+
+  .hero-banner {
+    padding: 28px !important;
+  }
+
+  .hero-banner h1 {
+    font-size: 30px;
+  }
+}
+
+/* ==================== 3. MOBILE VIEW (375px - 575px) ==================== */
+@media (max-width: 575px) {
+  .sit-logo-img {
+    height: 30px;
+  }
+
+  .brand-title {
+    font-size: 18px;
+  }
+
+  .brand-sub {
+    font-size: 9px;
+  }
+
+  .hero-banner {
+    padding: 20px !important;
+  }
+
+  .hero-banner h1 {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  .hero-desc {
+    font-size: 14px;
+  }
+
+  .hero-search-box .input-group {
+    border-bottom: 1px solid #D4E4DA;
+    padding-bottom: 4px;
+  }
+
+  .sahulat-select {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  .provider-card,
+  .profile-card,
+  .booking-form-card,
+  .bookings-wrapper {
+    padding: 18px !important;
+  }
+
+  .profile-lg-photo {
+    width: 68px;
+    height: 68px;
+  }
+
+  .back-to-top-btn {
+    width: 40px;
+    height: 40px;
+    bottom: 16px;
+    right: 16px;
+  }
+}

@@ -1,0 +1,479 @@
+/* ==================== SAHULAT DESIGN SYSTEM TOKENS ==================== */
+:root {
+  --sahulat-green: #1E7A3E;       /* Buttons, links */
+  --sahulat-green-dark: #165E2F;
+  --fresh-green: #2E9B4F;         /* Accents, success */
+  --sahulat-blue: #1D5FA8;        /* Secondary, info */
+  --sahulat-blue-soft: #EBF3FC;   /* Wireframe blue-tinted cards */
+  --ink: #0F2A4A;                 /* Headings */
+  --body-text: #2B3644;           /* Body text on white */
+  --mint-surface: #F3F8F4;        /* Mint cards & surfaces */
+  --page-white: #FFFFFF;          /* Page background */
+  --border-color: #D4E4DA;
+}
+
+/* ==================== GLOBAL BASE & TYPOGRAPHY ==================== */
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+  color: var(--body-text);
+  background-color: var(--page-white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5 {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* Utility Helpers */
+.text-ink { color: var(--ink) !important; }
+.text-sahulat-green { color: var(--sahulat-green) !important; }
+.text-fresh-green { color: var(--fresh-green) !important; }
+.text-sahulat-blue { color: var(--sahulat-blue) !important; }
+.text-fresh-light { color: #86EFAC !important; }
+.sahulat-border { border-color: var(--border-color) !important; }
+
+/* ==================== 1. STICKY HEADER & SIT LOGO ==================== */
+.sahulat-header {
+  background-color: var(--page-white);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 2px 12px rgba(15, 42, 74, 0.06);
+  padding: 10px 0;
+  z-index: 1030;
+}
+
+.sit-logo-img {
+  height: 36px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.logo-divider {
+  width: 1.5px;
+  height: 28px;
+  background-color: var(--border-color);
+}
+
+.footer-divider {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.brand-text-wrap {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-title {
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+
+.brand-sub {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--sahulat-green);
+}
+
+.sahulat-header .nav-link {
+  color: var(--body-text);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.sahulat-header .nav-link:hover,
+.sahulat-header .nav-link.active {
+  color: var(--sahulat-green);
+  border-bottom-color: var(--sahulat-green);
+}
+
+/* Pure CSS Mobile Navbar Toggle (No JavaScript) */
+#nav-toggle:checked ~ #sahulatMenu {
+  display: block;
+}
+
+.location-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--sahulat-blue-soft);
+  color: var(--sahulat-blue);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+/* ==================== 2. BUTTONS ==================== */
+.btn-sahulat-green {
+  background-color: var(--sahulat-green);
+  color: var(--page-white);
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1.5px solid var(--sahulat-green);
+  transition: all 0.2s ease;
+}
+
+.btn-sahulat-green:hover {
+  background-color: var(--sahulat-green-dark);
+  border-color: var(--sahulat-green-dark);
+  color: var(--page-white);
+  transform: translateY(-1px);
+}
+
+.btn-sahulat-blue {
+  background-color: var(--sahulat-blue);
+  color: var(--page-white);
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1.5px solid var(--sahulat-blue);
+  transition: all 0.2s ease;
+}
+
+.btn-sahulat-blue:hover {
+  background-color: #164B87;
+  border-color: #164B87;
+  color: var(--page-white);
+  transform: translateY(-1px);
+}
+
+.btn-sahulat-outline {
+  background-color: var(--page-white);
+  color: var(--sahulat-green);
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1.5px solid var(--sahulat-green);
+  transition: all 0.2s ease;
+}
+
+.btn-sahulat-outline:hover {
+  background-color: var(--mint-surface);
+  color: var(--sahulat-green);
+}
+
+/* ==================== 3. HERO BANNER & MINI STATS BAR ==================== */
+.hero-banner {
+  background:
+    linear-gradient(135deg, rgba(15, 42, 74, 0.88) 0%, rgba(30, 122, 62, 0.85) 100%),
+    url('./assets/images/hero-bg.jpg') center/cover no-repeat;
+  border: 1px solid #BFE0CA;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(15, 42, 74, 0.12);
+}
+
+.hero-banner h1 {
+  color: #FFFFFF !important;
+}
+
+.hero-desc {
+  max-width: 620px;
+  color: #F3F8F4 !important;
+}
+
+.hero-pill {
+  display: inline-block;
+  background-color: var(--page-white);
+  color: var(--sahulat-green);
+  border: 1px solid var(--border-color);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.hero-search-box {
+  background-color: var(--page-white);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(15, 42, 74, 0.06);
+}
+
+.hero-trust-card {
+  background-color: var(--page-white);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+}
+
+.stat-pill-box {
+  background-color: var(--mint-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+}
+
+/* ==================== 4. FOUR CATEGORY CARDS ==================== */
+.category-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--sahulat-blue-soft);
+  border: 1px solid #C8DDF5;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.category-card:hover,
+.category-card.active-cat {
+  border-color: var(--sahulat-blue);
+  box-shadow: 0 8px 22px rgba(29, 95, 168, 0.12);
+  transform: translateY(-3px);
+}
+
+.cat-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  background-color: var(--page-white);
+  border: 1px solid #C8DDF5;
+}
+
+.icon-green { color: var(--sahulat-green); }
+.icon-blue { color: var(--sahulat-blue); }
+
+/* ==================== 5. PROVIDER LISTING & CATEGORY PILLS ==================== */
+.sahulat-select {
+  border: 1.5px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--body-text);
+  background-color: var(--page-white);
+  min-width: 170px;
+}
+
+.filter-pill {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: var(--mint-surface);
+  color: var(--ink);
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-pill:hover,
+.filter-pill.pill-active {
+  background-color: var(--sahulat-green);
+  color: var(--page-white);
+  border-color: var(--sahulat-green);
+}
+
+.provider-card {
+  background-color: var(--sahulat-blue-soft);
+  border: 1px solid #C8DDF5;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(15, 42, 74, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.provider-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--sahulat-green);
+  box-shadow: 0 10px 24px rgba(30, 122, 62, 0.12);
+}
+
+.provider-photo {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--sahulat-green);
+  background-color: var(--page-white);
+  flex-shrink: 0;
+}
+
+.verified-badge {
+  background-color: var(--page-white);
+  color: var(--fresh-green);
+  border: 1px solid var(--border-color);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.service-pill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 8px;
+}
+
+.pill-green {
+  background-color: var(--page-white);
+  color: var(--sahulat-green);
+}
+
+.pill-blue {
+  background-color: var(--page-white);
+  color: var(--sahulat-blue);
+}
+
+/* ==================== 6. PROVIDER PROFILE SECTION ==================== */
+.profile-card {
+  background-color: var(--mint-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(15, 42, 74, 0.05);
+}
+
+.profile-lg-photo {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--sahulat-green);
+  background-color: var(--page-white);
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(30, 122, 62, 0.2);
+}
+
+.area-badge {
+  background-color: var(--sahulat-blue-soft);
+  color: var(--sahulat-blue);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+/* ==================== 7. BOOKING FORM & VALIDATION STATES ==================== */
+.booking-form-card {
+  background-color: var(--mint-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(15, 42, 74, 0.05);
+}
+
+.sahulat-input {
+  border: 1.5px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--body-text);
+  background-color: var(--page-white);
+  padding: 10px 12px;
+}
+
+.sahulat-input:focus {
+  border-color: var(--sahulat-blue);
+  box-shadow: 0 0 0 3px rgba(29, 95, 168, 0.12);
+}
+
+.sahulat-input:user-invalid {
+  border-color: #C53030;
+  background-color: #FFF9F9;
+}
+
+.sahulat-input:valid:not(:placeholder-shown) {
+  border-color: var(--fresh-green);
+}
+
+.form-info-box {
+  background-color: var(--sahulat-blue-soft);
+  color: var(--sahulat-blue);
+  border: 1px solid rgba(29, 95, 168, 0.2);
+}
+
+/* ==================== 8. MY BOOKINGS (STATUS CHIPS) ==================== */
+.bookings-wrapper {
+  background-color: var(--mint-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+}
+
+.booking-item-row {
+  background-color: var(--page-white);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+
+.status-pill {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 999px;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.pill-confirmed {
+  background-color: #DFF5E6;
+  color: var(--sahulat-green);
+}
+
+.pill-pending {
+  background-color: #DCEBFC;
+  color: var(--sahulat-blue);
+}
+
+.pill-completed {
+  background-color: #E8F7ED;
+  color: var(--fresh-green);
+}
+
+.pill-cancelled {
+  background-color: #FDE8E8;
+  color: #C53030;
+}
+
+/* ==================== 9. FOOTER & BACK-TO-TOP BUTTON ==================== */
+.sahulat-footer {
+  background:
+    linear-gradient(135deg, rgba(15, 42, 74, 0.95) 0%, rgba(22, 62, 92, 0.95) 100%),
+    url('./assets/images/footer-bg.jpg') center/cover no-repeat;
+  color: var(--page-white);
+}
+
+.footer-link {
+  color: #E2E8F0;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #86EFAC;
+}
+
+.back-to-top-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1050;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--sahulat-green), var(--sahulat-blue));
+  color: var(--page-white);
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(15, 42, 74, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.back-to-top-btn:hover {
+  color: var(--page-white);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(30, 122, 62, 0.35);
+}
